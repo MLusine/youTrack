@@ -1,0 +1,15 @@
+{
+  "name": "youtrack-test-app",
+  "version": "1.0.0",
+  "title": "Test Management Toggle",
+  "description": "A simple app that lists projects and toggles a test management flag.",
+  "entryPoint": "dist/app.js",
+  "extensionPoints": {
+    "MAIN_MENU_ITEM": {
+      "title": "Test Management",
+      "icon": "plugin",
+      "url": "index.html"
+    }
+  },
+  "permissions": ["ReadProjects", "UpdateProject"]
+}
